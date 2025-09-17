@@ -23,7 +23,7 @@ default = ["compression"]
 compression = ["bzip2", "flate2", "xz2", "zstd"]
 python = ["pyo3/extension-module"]
 python_test = ["pyo3"]
-xz2 = ["liblzma"]
+xz2 = ["dep:xz2"]
 
 [dependencies]
 buffer-redux = { version = "1", default-features = false }
@@ -32,7 +32,7 @@ bzip2 = { version = "0.4", optional = true }
 flate2 = { version = "1.0.30", optional = true }
 memchr = "2.7.2"
 pyo3 = { version = "0.24.1", optional = true }
-liblzma = { version = "0.3.1", optional = true }
+xz2 = { version = "0.1.7", optional = true, features = ["static"] }
 zstd = { version = "0.13.2", optional = true }
 
 [dev-dependencies]

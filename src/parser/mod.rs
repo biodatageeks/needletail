@@ -8,7 +8,7 @@ use bzip2::read::BzDecoder;
 #[cfg(feature = "flate2")]
 use flate2::read::MultiGzDecoder;
 #[cfg(feature = "xz2")]
-use liblzma::read::XzDecoder;
+use xz2::read::XzDecoder;
 #[cfg(feature = "zstd")]
 use zstd::stream::read::Decoder as ZstdDecoder;
 
@@ -175,7 +175,7 @@ mod test {
     #[cfg(feature = "flate2")]
     use flate2::{write::GzEncoder, Compression as GzCompression};
     #[cfg(feature = "xz2")]
-    use liblzma::write::XzEncoder;
+    use xz2::write::XzEncoder;
     #[cfg(feature = "zstd")]
     use zstd::stream::write::Encoder as ZstdEncoder;
 
